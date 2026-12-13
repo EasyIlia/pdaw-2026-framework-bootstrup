@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>История кошек | The world of cats.mur</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="hist.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- ШАПКА САЙТА (BOOTSTRAP NAVBAR) -->
+    <header class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="../homepage/homepage.html">
+                <img src="../Images/cat-icon.png" alt="Логотип сайта о котах" width="38" height="38">
+                <span>The world of cats.mur</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../homepage/homepage.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../page1History/hist.html">История</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../porod/porod.html">Породы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../priv/priv.html">Поведение</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../uhod/uhod.html">Уход</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../facts/facts.html">Факты</a>
+                    </li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                        <a class="btn btn-outline-light btn-sm"
+                           href="https://github.com/EasyIlia"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <img src="../Images/github.png" alt="GitHub" width="22" height="22">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- ОСНОВНАЯ ЧАСТЬ -->
+    <main class="container my-4 my-md-5">
+
+        <div class="title-block p-4 p-md-5 mb-4 bg-body-tertiary rounded-3 border text-center mx-auto">
+            <span class="badge text-bg-secondary mb-2">ПУТЕШЕСТВИЕ СКВОЗЬ ВРЕМЯ</span>
+            <h2 class="display-6 fw-bold mb-3">История кошек</h2>
+            <p class="lead mb-0">
+                От первых встреч с дикими кошками до появления домашних
+                любимцев. История отношений человека и кошки насчитывает
+                тысячи лет и прошла через множество эпох.
+            </p>
+        </div>
+
+        <!-- НАВИГАЦИЯ ПО ИСТОРИИ -->
+        <nav class="history-menu mb-5">
+            <a href="#beginning">Начало</a>
+            <a href="#evidence">Первые свидетельства</a>
+            <a href="#egypt">Египет</a>
+            <a href="#spread">Распространение</a>
+            <a href="#middle-ages">Средние века</a>
+        </nav>
+
+        <!-- ВРЕМЕННАЯ ШКАЛА -->
+        <section class="timeline">
+
+            <!-- СОБЫТИЕ 1 -->
+            <div class="event left" id="beginning">
+                <div class="date">
+                    <span class="badge text-bg-dark">10–12 тысяч лет назад</span>
+                </div>
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h3 class="card-title h4 mb-3">Как всё началось</h3>
+                        <p class="card-text">
+                            История домашних кошек тесно связана с появлением
+                            земледелия. Около 10–12 тысяч лет назад на Ближнем
+                            Востоке люди начали переходить от кочевого образа
+                            жизни к оседлому.
+                        </p>
+                        <p class="card-text">
+                            Люди выращивали зерно и создавали запасы продуктов.
+                            Это привлекало мышей и крыс, которые уничтожали
+                            запасы пищи. Вслед за грызунами возле поселений
+                            начали появляться дикие кошки.
+                        </p>
+                        <p class="card-text mb-0">
+                            Кошки получали удобное место для охоты, а люди
+                            избавлялись от вредителей. Постепенно животные
+                            привыкали к соседству с человеком.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- СОБЫТИЕ 2 -->
+            <div class="event right" id="evidence">
+                <div class="date">
+                    <span class="badge text-bg-dark">Около 9500 лет назад</span>
+                </div>
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h3 class="card-title h4 mb-3">Первые свидетельства</h3>
+                        <p class="card-text">
+                            Одно из самых известных доказательств древней связи
+                            человека и кошки было обнаружено на острове Кипр.
+                            Археологи нашли захоронение, в котором человек
+                            был похоронен рядом с кошкой.
+                        </p>
+                        <p class="card-text">
+                            Дикие кошки не были обычными животными для этого
+                            острова. Вероятно, животное было привезено туда
+                            людьми.
+                        </p>
+                        <p class="card-text mb-0">
+                            Находка показывает, что люди уже тогда содержали
+                            кошек рядом с собой и могли перевозить их
+                            на большие расстояния.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- СОБЫТИЕ 3 -->
+            <div class="event left" id="egypt">
+                <div class="date">
+                    <span class="badge text-bg-dark">Древний Египет</span>
+                </div>
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h3 class="card-title h4 mb-3">Кошки становятся особенными</h3>
+                        <p class="card-text">
+                            В Древнем Египте кошек ценили за способность
+                            охотиться на мышей и защищать запасы зерна.
+                            Со временем их значение стало не только
+                            практическим, но и религиозным.
+                        </p>
+                        <p class="card-text">
+                            Кошек связывали с богиней Бастет, которую изображали
+                            в виде женщины с головой кошки или полностью
+                            в образе этого животного.
+                        </p>
+                        <p class="card-text">
+                            Бастет считалась богиней защиты, домашнего очага,
+                            материнства и плодородия. В Египте также существовали
+                            захоронения мумифицированных кошек.
+                        </p>
+                        <div class="images">
+                            <img src="../Images/egipet.jpeg" alt="Кошка в Древнем Египте">
+                            <img src="../Images/bastet.jpeg" alt="Изображение богини Бастет">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- СОБЫТИЕ 4 -->
+            <div class="event right" id="spread">
+                <div class="date">
+                    <span class="badge text-bg-dark">Античность</span>
+                </div>
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h3 class="card-title h4 mb-3">Распространение по миру</h3>
+                        <p class="card-text">
+                            Постепенно кошки начали появляться в новых регионах.
+                            Важную роль в этом сыграли торговля и мореплавание.
+                            Люди перевозили товары между городами и странами,
+                            а вместе с ними могли перевозить и кошек.
+                        </p>
+                        <p class="card-text">
+                            Особенно полезными животные оказались на торговых
+                            кораблях. В трюмах хранились зерно, мука и другие
+                            продукты, которые привлекали грызунов.
+                        </p>
+                        <p class="card-text mb-0">
+                            Кошки помогали защищать запасы и постепенно
+                            распространялись по Европе, Азии и другим
+                            частям света.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- СОБЫТИЕ 5 -->
+            <div class="event left" id="middle-ages">
+                <div class="date">
+                    <span class="badge text-bg-dark">Средние века</span>
+                </div>
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h3 class="card-title h4 mb-3">От полезных охотников до суеверий</h3>
+                        <p class="card-text">
+                            В Средние века отношение к кошкам в разных регионах
+                            сильно отличалось. Во многих местах их продолжали
+                            ценить за способность ловить мышей и крыс.
+                        </p>
+                        <p class="card-text">
+                            Однако в некоторых европейских обществах кошек
+                            начали связывать с суевериями и колдовством.
+                            Особенно часто подозрение вызывали чёрные кошки.
+                        </p>
+                        <p class="card-text">
+                            Из-за подобных представлений животные иногда
+                            становились жертвами жестокого обращения.
+                            При этом во многих местах кошки продолжали
+                            спокойно жить рядом с человеком.
+                        </p>
+                        <div class="images">
+                            <img src="../Images/srveka.jpeg" alt="Кошки в Средние века">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ИТОГ -->
+        <section class="ending alert alert-secondary mt-5 p-4" role="alert">
+            <h2 class="alert-heading h4">От древних поселений до наших домов</h2>
+            <p class="mb-0">
+                За тысячи лет кошки прошли путь от диких охотников,
+                живших возле человеческих поселений, до домашних животных,
+                которые стали частью повседневной жизни миллионов людей.
+                При этом они сохранили многие природные инстинкты
+                и независимый характер.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- ПОДВАЛ САЙТА -->
+    <footer class="bg-dark text-light text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-1 fw-bold">The world of cats.mur</p>
+            <p class="mb-0 small text-secondary">Сайт о кошках и жизни рядом с ними</p>
+        </div>
+    </footer>
+
+    <!-- КНОПКА НАВЕРХ -->
+    <a href="#" class="btn btn-dark rounded-circle scroll-top-btn" aria-label="Наверх">
+        <img src="../Images/lapka.png" alt="Наверх" width="28" height="28">
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

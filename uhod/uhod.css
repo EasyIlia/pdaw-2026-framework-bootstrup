@@ -1,0 +1,106 @@
+/* СТИЛИ СТРАНИЦЫ УХОДА (СТРУКТУРА + СТИЛЬ BOOTSTRAP) */
+
+body {
+    font-family: 'Roboto Slab', Arial, sans-serif;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.rules-text {
+    margin-bottom: 35px;
+    font-size: 17px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-text {
+    padding: 20px;
+}
+
+.card-text p {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.ending p {
+    font-size: 17px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.scroll-top-btn {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.75;
+    z-index: 100;
+}
+
+.scroll-top-btn:hover {
+    opacity: 1;
+}
+
+@media (max-width: 950px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar-brand span {
+        font-size: 18px;
+    }
+
+    .intro p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .rules-text {
+        font-size: 15px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .card-text p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .ending p {
+        font-size: 15px;
+        text-align: left;
+    }
+}

@@ -1,0 +1,157 @@
+/* СТИЛИ СТРАНИЦЫ ПОРОД (СТРУКТУРА + СТИЛЬ BOOTSTRAP) */
+
+body {
+    font-family: 'Roboto Slab', Arial, sans-serif;
+}
+
+.title-block {
+    max-width: 800px;
+}
+
+.types {
+    display: flex;
+    gap: 20px;
+    margin: 40px 0 60px;
+}
+
+.type-box {
+    flex: 1;
+}
+
+.main-breed {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    margin: 50px 0;
+    padding: 25px;
+}
+
+.main-photo {
+    flex: 1;
+}
+
+.main-photo img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.main-info {
+    flex: 1;
+}
+
+.main-info p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.catalog {
+    margin: 70px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-body p {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.table-block {
+    margin: 60px 0;
+}
+
+.table-block h2,
+.table-block > p {
+    text-align: center;
+}
+
+.table-wrap {
+    margin-top: 25px;
+    overflow-x: auto;
+}
+
+.ending p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.scroll-top-btn {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.75;
+    z-index: 100;
+}
+
+.scroll-top-btn:hover {
+    opacity: 1;
+}
+
+@media (max-width: 767px) {
+    .navbar-brand span {
+        font-size: 18px;
+    }
+
+    .types {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .main-breed {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .main-photo {
+        width: 100%;
+    }
+
+    .main-photo img {
+        height: 220px;
+    }
+
+    .main-info p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .card-body p {
+        font-size: 15px;
+        text-align: left;
+    }
+
+    .ending p {
+        font-size: 15px;
+        text-align: left;
+    }
+}
